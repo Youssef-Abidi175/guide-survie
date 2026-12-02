@@ -24,6 +24,12 @@
 const FICHES = [
 
   {
+    titre: "Quoi manger à midi ?",
+    categorie: "Alimentation",
+    texte: "Je vous conseille de manger des fruits et légumes, ainsi que des protéines pour rester en forme.",
+    auteur: "Med Amine Cherif"
+  },
+  {
     titre: "La salle de travail du premier",
     categorie: "Études",
     texte: "Silencieuse jusqu'à 16h, beaucoup moins après. Si vous avez un partiel à réviser, venez le matin.",
