@@ -41,9 +41,12 @@ const FICHES = [
     texte: "Pour certains les clubs sont une perte de temps mais en vrai ce sont des activités essentielles du quotidien    que chaque élève en a besoin afin de combattre le stress",
     auteur: "Skander"
   },
-
-
-
+  {
+    titre: "Organisation",
+    categorie: "Vie pratique",
+    texte: "Il faut s'organiser dès le début de l'année pour mieux progresser.",
+    auteur: "Molka"
+  },
   {
     titre: "Le café du matin",
     categorie: "Vie pratique",
