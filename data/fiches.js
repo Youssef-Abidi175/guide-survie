@@ -191,6 +191,13 @@ const FICHES = [
 
   // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
   {
+    titre: "Comprendre avant d'avancer",
+    categorie: "Études",
+    texte: "Ne passez jamais à la suite d'un cours si une étape vous échappe encore. Une notion mal comprise aujourd'hui devient un blocage demain. Prenez le temps de poser vos questions, de refaire les exemples et de reformuler avec vos propres mots : apprendre lentement mais solidement va toujours plus loin qu'apprendre vite et à moitié.",
+    auteur: "Hana"
+  },
+
+  {
     titre: "Demandez de l'aide à vos proches quand vous ne vous sentez pas bien",
     categorie: "Bonheur et amour",
     texte: "Quand tout vas mal, il faut consulté de l'aide a vos amis, ils peuvent s'avérer plus sage qu'ils n'en n'ont l'air(sauf si votre ami c'est Skander)",
