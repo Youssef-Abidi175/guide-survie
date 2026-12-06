@@ -35,6 +35,14 @@ const FICHES = [
     texte: "Afin de réussir ses examens il faut toujours être à jour dans toutes les matières ",
     auteur: "Skander"
   },
+
+    {
+    titre: "Comment rejoindre un club universitaire ?",
+    categorie: "Vie pratique",
+    texte: "Renseignez-vous sur les clubs disponibles et leurs modalités d'inscription pour participer à leurs activités.",
+    auteur: "Mayssa"
+  },
+  
   {
     titre: "comment combattre le stress",
     categorie: "études",
@@ -188,6 +196,7 @@ const FICHES = [
     texte: "Quand tout vas mal, il faut consulté de l'aide a vos amis, ils peuvent s'avérer plus sage qu'ils n'en n'ont l'air(sauf si votre ami c'est Skander)",
     auteur: "Youssef"
   },
+
     {
     titre: "Le stress au travail",
     categorie: "bien etre",
