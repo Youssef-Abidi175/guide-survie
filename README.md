@@ -44,6 +44,10 @@ Kenza Hadil Rahmani
 ```
 ---
 
+## Remerciements 
+
+Merci beaucoup pour les fiches que vous nous avez envoyées, elles nous ont été très utiles ! Merci aussi pour votre réactivité et votre collaboration.
+
 ## En cas de problème
 
 Consultez le [mur des pannes](https://liliasfaxi.github.io/git-tp-dauphine/pannes) sur le site des TP, et ajoutez-y la vôtre si elle n'y figure pas encore.
