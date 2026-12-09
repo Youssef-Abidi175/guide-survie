@@ -30,7 +30,8 @@ Après chaque modification, enregistrez le fichier et rafraîchissez la page du 
 | `defis.md` | Les fonctionnalités bonus, pour aller plus loin |
 
 ---
-
+## Le projet:
+Ce projet comporte plusieurs conseils qui sont utiles pour les nouveaux étudiants de Dauphine afin de les aider pour mieux découvrir l'université et pour gagner en efficacité.Il regroupe plusieurs conseils avec un titre traitant de l'idée générale, la description et l'auteur.
 ## Contributeurs
 
 Ajoutez votre ligne à la fin de cette liste, en respectant le format.
@@ -41,6 +42,8 @@ Ajoutez votre ligne à la fin de cette liste, en respectant le format.
 <!-- ===== AJOUTEZ VOTRE NOM CI-DESSOUS ===== -->
 Abidi Youssef
 Kenza Hadil Rahmani
+Skander Farhat
+Zakaria Ben Salah
 <!-- ===== FIN DES CONTRIBUTEURS ===== -->
 ```
 ---
