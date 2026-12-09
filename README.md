@@ -6,7 +6,8 @@ recevoir en arrivant sur le campus.
 Ce dépôt est le support du module **Git & GitHub**. Vous n'avez pas à
 savoir développer pour y contribuer : chaque modification à faire vous
 est donnée mot pour mot dans l'énoncé du TP.
-
+Ce depot reunis represente l'ensemble du travail realisé pendant le cours 
+de Git et Github des eleve L1 MIA du campus de Tunis de L'université PSL
 ---
 
 ## Ouvrir le site
